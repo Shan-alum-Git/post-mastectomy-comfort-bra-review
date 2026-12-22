@@ -1,0 +1,40 @@
+item,product,vendor,pack_size,price_inr,url,date_checked,status
+1,"Anycubic TPU 95A Black 1.75mm",Robocraze,1 kg spool,2799,https://robocraze.com/products/anycubic-tpu-95a-black-1kg-flexible-1-75mm-3d-printer-filament,2026-12-12,snippet_only
+1,"Pro-Range TPU 95A 1.75mm gray",Robu.in,1 kg spool,,https://stgaws.robu.in/product/pro-range-tpu-95a-filament-1-75mm-1-kg-spool-gray,2026-12-12,not_found
+2,"Anycubic PETG Black 1.75mm",Robocraze,1 kg spool,949,https://robocraze.com/products/anycubic-petg-black-1kg-1-75mm-petg-3d-printer-filament,2026-12-12,snippet_only
+2,"Dream Polymer PETG Pro silver grey 1.75mm",Zbotic,1 kg spool,1164.66,https://zbotic.in/product/petg-pro-silver-grey-filaments1-75mm/,2026-12-12,snippet_only
+3,"Food-grade silicone sheet 0.5mm (per-kg listing)",IndiaMART seller (Ahmedabad),per kg,350,https://m.indiamart.com/impcat/silicone-sheets.html,2026-12-12,snippet_only
+4,"LSR-210 Slow Shore 10 liquid silicone (catalyst not confirmed platinum)",IndiaMART,per kg (5.25 kg pack),810,https://m.indiamart.com/impcat/liquid-silicone-rubber.html,2026-12-12,snippet_only
+4,"Platinum-cure 0 Shore A liquid silicone",Sudridh Impex (IndiaMART),per kg,1000,https://m.indiamart.com/sudridh-impex,2026-12-12,snippet_only
+5,"M3 x 8mm brass heat-set insert",Robu.in,25 pcs,,https://robu.in/?p=261233,2026-12-12,not_found
+5,"M3 x 15mm brass heat-set insert (size mismatch, for reference)",Quartz Components,10 pcs,60,https://quartzcomponents.com/products/m3-x-15mm-brass-heat-set-threaded-round-insert-nut-10-pcs,2026-12-12,snippet_only
+5,"M3 x 8mm stainless steel screws, small pack",,,,,2026-12-12,not_found
+6,"Neodymium disc magnet 6x2mm",Indian Robo Store,10 pcs,129,https://indianrobostore.com/product/6mm-x-2mm-disc-shaped-strong-neodymium-magnets-for-multipurpose-pack-of-10pc,2026-12-12,page_verified
+7,"Proberos braided PE fishing line 0.45mm 70LB",Flipkart,100 m,360,https://www.flipkart.com/proberos-braided-fishing-line/p/itm2c36e228bc3e5,2026-12-12,snippet_only
+7,"Scheibe braided fishing line 0.50mm 80LB (material listed as polystyrene)",Flipkart,100 m,198,https://www.flipkart.com/scheibe-braided-fishing-line/p/itm7f38544ac7b93,2026-12-12,snippet_only
+8,"PTFE tube 2mm ID x 4mm OD",Robocraze,1 m,76,https://robocraze.com/products/teflon-tubing-for-3d-printers-1-75mm-filament-2mm-id-x-4mm-od,2026-12-12,snippet_only
+8,"PTFE tube 2mm ID x 4mm OD (price text ambiguous)",Robu.in,1 m,,https://stg.robu.in/product/ptfe-2x4mm-teflon-tubing-for-3d-printers-1-75mm-filament-1m,2026-12-12,not_found
+9,"Compression spring assortment 0.3-0.5mm wire",,,,,2026-12-12,not_found
+10,"3D spacer air mesh 8mm pile 200 GSM",IndiaMART seller (Sonipat),per metre,60,https://m.indiamart.com/impcat/spacer-fabric.html,2026-12-12,snippet_only
+10,"3D spacer / air mesh fabric",Arknits India (IndiaMART),per metre,72,https://m.indiamart.com/arknits-india,2026-12-12,snippet_only
+11,"Woven elastic tape 25mm",Meesho,10 m roll,103,https://www.meesho.com/woven-elastic-tape-25mm-10-meters-pack-of-1-roll/p/82leqy,2026-12-12,snippet_only
+12,"Hook and loop sew-on tape 25mm",Lubna Stores (IndiaMART),per roll (length not seen),100,https://m.indiamart.com/impcat/hook-and-loop-tapes.html,2026-12-12,snippet_only
+12,"Single-sided hook and loop tape 25mm",Swatej (IndiaMART),25 m roll,125,https://www.indiamart.com/swatejhookloop/hook-loop.html,2026-12-12,snippet_only
+13,"Amoena Theraport front-closure post-surgery bra",Ubuy India,1 bra,7817,https://www.ubuy.co.in/product/PGJF8E-theraport-post-surgery-bra-2161,2026-12-12,snippet_only
+13,"Post-surgery front-open bra (cotton-elastane blend, not pure cotton)",Myadira,pack of 3,2535,https://myadira.com/products/post-surgery-bra,2026-12-12,snippet_only
+14,"Meltblown PP filter fabric 25-30 GSM",IndiaMART seller (New Delhi),per kg,180,https://m.indiamart.com/city/new-delhi/melt-blown-fabrics.html,2026-12-12,snippet_only
+15,"Stainless steel shot 3mm 500 g",,,,,2026-12-12,not_found
+15,"Tungsten putty 100 g",,,,,2026-12-12,not_found
+16,"GY-SHT31-D temperature/humidity module",Rajguru Electronics (IndiaMART),1 pc,203,https://m.indiamart.com/proddetail/gy-sht31-d-digital-temperature-and-humidity-sensor-module-2854294349097.html,2026-12-12,snippet_only
+16,"KTC CONS LABS SHT31-D breakout",Flipkart,1 pc,406,https://www.flipkart.com/ktc-cons-labs-sht31-temperature-sht31-d-humidity-sensor-module-microcontroller-iic-i2c-breakout-weather-3v-5v-compliant-arduino-electronic-components-hobby-kit/p/itmbc9b309dd48d7,2026-12-12,snippet_only
+17,"ESP32-C3 Super Mini dev board (unsoldered)",Robocraze,1 pc,249,https://robocraze.com/products/esp32-c3-super-mini-development-board-unsoldered,2026-12-12,snippet_only
+17,"ESP32-C3 Supermini RISC-V Type-C",Probots,1 pc,299,https://probots.co.in/esp32-c3-supermini-development-board-risc-v-wifi-bt-type-c.html,2026-12-12,snippet_only
+18,"5V 3010 cooling fan",Zbotic,1 pc,56.64,https://zbotic.in/product/3010-5v-cooling-fan/,2026-12-12,snippet_only
+18,"Fanon Mini 3010 brushless 5V fan (excl. GST)",Electronicspices,1 pc,423.73,https://electronicspices.com/product/mini-3010-1-25-inch-30x30x10mm-brushless-dc-5v-exhaust-cooling-fan,2026-12-12,snippet_only
+19,"TP4056 Type-C charger module",Robocraze,1 pc,17,https://robocraze.com/products/tp4056-li-ion-battery-charging-module,2026-12-12,snippet_only
+19,"Small LiPo cell",,,,,2026-12-12,not_found
+20,"HOMEBASIC digital kitchen scale 1g-5kg (Amazon.in deal)",DealsMagnet (Amazon.in listing),1 pc,599,https://www.dealsmagnet.com/deal/homebasic-digital-kitchen-weighing-scale-1g-5kg-5--1bf1a3YF,2026-12-12,snippet_only
+20,"HealthSense Chef-Mate KS 63 5kg",Flipkart,1 pc,1338,https://www.flipkart.com/health-sense-chef-mate-digital-kitchen-weighing-scale/p/itme9ydpuh9hhfrg,2026-12-12,snippet_only
+21,"FSR 402 force sensor (excl. GST)",Vishaworld,1 pc,457.63,https://vishaworld.com/products/fsr-402-force-sensor,2026-12-12,snippet_only
+21,"Seeed Grove round force sensor FSR402 (incl. GST and duties)",Tanotis,1 pc,1889.48,https://tanotis.com/products/seeed-studio-101020553-round-force-sensor-module-3-3v-5v-arduino-amp-raspberry-pi-board,2026-12-12,snippet_only
+22,"10mm bra slider ring (per piece, pack not stated)",IndiaMART seller (Mumbai),per piece,1,https://m.indiamart.com/impcat/bra-slider.html,2026-12-12,snippet_only
